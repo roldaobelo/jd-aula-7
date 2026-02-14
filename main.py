@@ -24,17 +24,25 @@ should return [8]
 =======================================================================================
 """
 
-def return_numbers_above_limit(numbers: list[float], limit: int) -> list[float]:
-    try:
-        result_list = [number for number in numbers if number > limit]
-    except ValueError:
-        print(f'Apenas números são aceitos.')
-    return result_list
+# def return_numbers_above_limit(numbers: list[float], limit: int) -> list[float]:
+#     try:
+#         result_list = [number for number in numbers if number > limit]
+#     except ValueError:
+#         print(f'Apenas números são aceitos.')
+#     return result_list
 
-numbers = [1,3,5,8,16,76]
-limit = 16
+# numbers = [1,3,5,8,16,76]
+# limit = 16
 
-result = return_numbers_above_limit(numbers=numbers, limit=limit)
+# result = return_numbers_above_limit(numbers=numbers, limit=limit)
 
-print(result)
+# print(result)
+
+
+"""
+============= Exercício 3: Contar Valores Únicos em uma lista =====================
+Dada um lista de números, retorne os valores únicos dessa list
+=======================================================================================
+"""
+
 
